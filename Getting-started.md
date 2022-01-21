@@ -6,7 +6,7 @@
 <img src='https://user-images.githubusercontent.com/79997705/150583736-12b0bb86-bd27-4f72-a4da-1d3566a29277.png' width='500px' heigth='850px'>
 </div>
 
-## Getting Started
+## Project idea
 
 This project came from the idea of having a simple but robust documentation template. 
 This documentation supports everything you want. 
