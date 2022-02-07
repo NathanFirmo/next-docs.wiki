@@ -8,9 +8,11 @@
 
 ## Project idea
 
-This project came from the idea of having a simple but robust documentation template. 
-This documentation supports everything you want. 
-There are no limits. It was built on the Next.js so you can put you own components.
+This project came from the idea of having a simple but robust documentation template.
+This documentation supports everything you want.
+There are no limits. It's built on Next.js so you can place your own components.
+It supports authentication, Markdown, react and Typescript components. You have all the freedom to
+build your documentation the way you imagine it and still have the speed of writing in Markdown.
 
 ## Download the project
 
